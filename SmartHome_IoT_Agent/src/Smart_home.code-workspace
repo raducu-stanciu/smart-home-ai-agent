@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"name": "SmartHome_IoT_Agent",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}

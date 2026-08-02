@@ -1,0 +1,15 @@
+# Python & Virtual Environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Databases (nu urcăm baza de date locală)
+*.db
+*.sqlite3
+
+# IDE / OS settings
+.vscode/
+.idea/
+.DS_Store
