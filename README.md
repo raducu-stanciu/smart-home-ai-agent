@@ -88,7 +88,7 @@ Before flashing the ESP32, update your network credentials:
 ### 2. Environment Setup
 Clone the repository and install dependencies:
 ```bash
-git clone https://github.com/your-username/smart-home-telemetry-ai.git
+git clone https://github.com/raducu-stanciu/smart-home-ai-agent.git
 cd smart-home-telemetry-ai
 python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
