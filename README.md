@@ -69,7 +69,7 @@ From the frontend's perspective, I chose Streamlit because it allowed me to quic
 ### 0. Firmware Configuration
 Before flashing the ESP32, update your network credentials:
 1. Navigate to the `include/` directory.
-2. Create/edit `config.h` (or `secrets.h`) with your local environment settings:
+2. Create/edit `config.h`  with your local environment settings:
    ```cpp
    #define WIFI_SSID "Your_WiFi_Name"
    #define WIFI_PASSWORD "Your_WiFi_Password"
