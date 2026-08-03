@@ -1,4 +1,4 @@
-# Smart Home IoT & AI Telemetry System
+# Smart Home AI Agent and Telemetry System
 
 A full-stack, end-to-end Smart Home IoT solution integrating hardware sensor telemetry acquisition with a local AI-powered natural language query engine. 
 
